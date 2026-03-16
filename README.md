@@ -1,9 +1,4 @@
-<b><h3>Hi there!</h3></b>
-I'm Rithvik, a undegraduate computer science student.
-
-I am a passionate software developer with a strong focus on building intelligent, efficient, and scalable systems. My work spans across AI-driven solutions, automation tools, and smart embedded systems, combining analytical thinking with practical implementation. 
-
-I enjoy solving complex technical problems, exploring emerging technologies, and contributing to projects that create real-world impact. My approach to development emphasizes clean architecture, maintainable code, and continuous learning.
+<b><h3>HellOooo!</h3></b>
 
 ### Let's connect!
 <p align="left">
